@@ -1,0 +1,15 @@
+# Flutter/Dart/Pub related 
+.dart_tool/ 
+.flutter-plugins 
+.flutter-plugins-dependencies 
+.packages 
+pubspec.lock 
+# Android related 
+.gradle/ 
+**/build/ 
+local.properties 
+**/captures/ 
+# iOS/macOS 
+**/Pods/ 
+*.xcworkspace 
+DerivedData/ 
